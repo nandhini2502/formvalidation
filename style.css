@@ -1,0 +1,49 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#registerForm{
+  border: 2px solid rgb(87, 83, 83);
+}
+
+form{
+  width: 320px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.form-group{
+  margin-bottom: 15px;
+}
+
+input{
+  width: 100px;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+}
+
+input.error-input{
+  border-color: red;
+}
+
+input.success-input{
+  border-color: green;
+}
+
+small.error{
+  color: red;
+  font-size: 12px;
+}
+
+button{
+  width: 100px;
+  padding: 10px;
+  background: rgb(36, 36, 203);
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
